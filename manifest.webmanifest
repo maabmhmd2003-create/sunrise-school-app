@@ -1,1 +1,16 @@
-{"name":"مدارس صن رايز الخاصة","short_name":"صن رايز","lang":"ar","dir":"rtl","start_url":"./","display":"standalone","background_color":"#f1f5fb","theme_color":"#08265d","icons":[{"src":"assets/logo.jpg","sizes":"any","type":"image/jpeg"}]}
+{
+  "name": "صن رايز",
+  "short_name": "صن رايز",
+  "description": "تطبيق مدرسة صن رايز الإلكتروني",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
